@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    tools:layout_editor_absoluteX="10dp"
+    tools:layout_editor_absoluteY="-36dp">
+
+    <LinearLayout
+        android:id="@+id/calculateDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/group">
+
+        <EditText
+            android:id="@+id/firstParameter"
+            android:layout_width="73dp"
+            android:layout_height="48dp"
+            android:textAlignment="center"
+            android:ems="10"
+            android:inputType="numberDecimal"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:layout_editor_absoluteY="92dp" />
+
+        <TextView
+            android:id="@+id/operator"
+            android:layout_width="33dp"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:layout_height="27dp"
+            tools:layout_editor_absoluteX="310dp"
+            tools:layout_editor_absoluteY="101dp" />
+
+
+
+        <EditText
+            android:id="@+id/secondParameter"
+            android:textAlignment="center"
+            android:layout_width="73dp"
+            android:layout_height="48dp"
+            android:ems="10"
+            android:inputType="numberDecimal"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:layout_editor_absoluteY="92dp" />
+
+        <TextView
+            android:id="@+id/equally"
+            android:layout_width="33dp"
+            android:layout_height="27dp"
+            android:text="="
+            android:textSize="18sp"
+            android:textAlignment="center"
+            tools:layout_editor_absoluteX="248dp"
+            tools:layout_editor_absoluteY="101dp" />
+
+        <TextView
+            android:id="@+id/result"
+            android:layout_width="98dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:textSize="18sp"
+            tools:layout_editor_absoluteX="125dp"
+            tools:layout_editor_absoluteY="101dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Т-423901-НТ"
+        android:textColor="#FF0000"
+        android:textColorLink="#00000000"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.924"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.022" />
+
+    <TextView
+        android:id="@+id/fullName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ромашко Никита Дмитриевич"
+        android:textColor="#808080"
+        android:textColorLink="#00000000"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.075"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.977" />
+
+
+    <GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:paddingTop="50dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/calculateDetails"
+        tools:layout_editor_absoluteY="-138dp">
+
+        <Button
+            android:id="@+id/plusButton"
+            style="@style/Widget.Button.Square"
+            android:layout_width="80dp"
+            android:layout_marginEnd="10dp"
+            android:layout_height="100dp"
+            android:layout_rowSpan="2"
+            android:text="+" />
+
+        <Button
+            android:id="@+id/minusButton"
+            android:layout_marginEnd="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-" />
+
+        <Button
+            android:id="@+id/divisionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="/" />
+
+        <Button
+            android:id="@+id/multiplicationButton"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="2"
+            android:text="*" />
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="270dp"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="3"
+            android:text="C" />
+    </GridLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
